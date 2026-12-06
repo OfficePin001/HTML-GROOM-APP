@@ -70,6 +70,15 @@
         <label for="fontSlider">Font Size: <span id="sizeNum">16</span>px</label><br>
     <input type="range" id="fontSlider" min="16" max="48" value="16" step="1">
     </div>
+    <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register(
+      "/service-worker.js"
+    );
+  });
+}
+</script>
 <script src="Learn HTML.js"></script>
 </body>
   <span>
