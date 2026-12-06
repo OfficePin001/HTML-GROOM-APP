@@ -26,23 +26,23 @@
   ], 
 "screenshots": [
   {
-    "src": "/screenshots/home.png",
+    "src": "/screenshots/home.PNG",
     "sizes": "720x1600",
-    "type": "image/png",
+    "type": "image/PNG",
     "form_factor": "narrow",
     "label": "HTML Groom Homepage"
   },
   {
-    "src": "/screenshots/learning.png",
+    "src": "/screenshots/learning.PNG",
     "sizes": "720x1600",
-    "type": "image/png",
+    "type": "image/PNG",
     "form_factor": "narrow",
     "label": "HTML Learning Interface"
   },
   {
-    "src": "/screenshots/practice.png",
+    "src": "/screenshots/practice.PNG",
     "sizes": "720x1600",
-    "type": "image/png",
+    "type": "image/PNG",
     "form_factor": "narrow",
     "label": "HTML Practice Section"
   }
