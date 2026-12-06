@@ -24,4 +24,27 @@
       "purpose": "any"
     }
   ]
+"screenshots": [
+  {
+    "src": "/screenshots/home.png",
+    "sizes": "ACTUAL_WIDTHxACTUAL_HEIGHT",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "HTML Groom Homepage"
+  },
+  {
+    "src": "/screenshots/learning.png",
+    "sizes": "ACTUAL_WIDTHxACTUAL_HEIGHT",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "HTML Learning Interface"
+  },
+  {
+    "src": "/screenshots/practice.png",
+    "sizes": "ACTUAL_WIDTHxACTUAL_HEIGHT",
+    "type": "image/png",
+    "form_factor": "narrow",
+    "label": "HTML Practice Section"
+  }
+]
 }
