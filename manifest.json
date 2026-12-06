@@ -28,21 +28,21 @@
   {
     "src": "/screenshots/home.PNG",
     "sizes": "720x1600",
-    "type": "image/PNG",
+    "type": "image/png",
     "form_factor": "narrow",
     "label": "HTML Groom Homepage"
   },
   {
     "src": "/screenshots/learning.PNG",
     "sizes": "720x1600",
-    "type": "image/PNG",
+    "type": "image/png",
     "form_factor": "narrow",
     "label": "HTML Learning Interface"
   },
   {
     "src": "/screenshots/practice.PNG",
     "sizes": "720x1600",
-    "type": "image/PNG",
+    "type": "image/png",
     "form_factor": "narrow",
     "label": "HTML Practice Section"
   }
